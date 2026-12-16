@@ -22,12 +22,6 @@
   <img src="media/unlockanimation.gif" width="360" alt="Unlock with Lamha" />
 </p>
 
-<p align="center">
-  <img src="media/idleanimation.gif" width="140" alt="Idle" />
-  &nbsp;&nbsp;
-  <img src="media/idleanimation2.gif" width="140" alt="Scanning" />
-</p>
-
 ---
 
 ### What it does
